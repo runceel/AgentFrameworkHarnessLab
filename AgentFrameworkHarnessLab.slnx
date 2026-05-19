@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="HarnessAgentMode/HarnessAgentMode.csproj" />
+  <Project Path="HarnessFileAccess/HarnessFileAccess.csproj" />
+  <Project Path="HarnessFileMemory/HarnessFileMemory.csproj" />
+  <Project Path="HarnessSubAgents/HarnessSubAgents.csproj" />
+  <Project Path="HarnessToolApproval/HarnessToolApproval.csproj" />
+  <Project Path="HarnessWithTodo/HarnessWithTodo.csproj" />
+  <Project Path="HelloHarness/HelloHarness.csproj" />
+</Solution>

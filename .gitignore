@@ -1,0 +1,17 @@
+## bin / obj
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+
+## Rider / Riderbus
+.idea/
+
+## User secrets
+*.user-secrets.json
+
+## OS
+Thumbs.db
+.DS_Store
